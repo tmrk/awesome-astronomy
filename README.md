@@ -353,7 +353,7 @@ Selected Space & Physics projects:
 * [Heavens-Above](https://play.google.com/store/apps/details?id=com.heavens_above.viewer&hl=en&gl=US) - App provides you with precise pass predictions for the ISS, visible satellites and radio satellites.
 * [Star Trails](https://play.google.com/store/apps/details?id=com.slash.startrails&hl=en&gl=US) - App quite good, If you have some long exposures and want to create star trails from them.
 * [Night Sky](https://apps.apple.com/us/app/night-sky/id475772902) - A stargazing reference app, where the user can explore a virtual representation of the night sky to identify stars, planets, constellations and satellites.
-* [Vastness](https://apps.apple.com/app/vastness/id6847782714) - Interactive cosmic size-comparison app for iPhone and iPad comparing planets, moons, stars and black holes at true scale, with real-time relativistic black hole rendering. One-time purchase ($2.99), works offline.
+* [Vastness](https://apps.apple.com/app/vastness/id6847782714) - Interactive cosmic size-comparison app for iPhone, iPad and Mac comparing planets, moons, stars and black holes at true scale, with real-time general-relativity black hole rendering and a Cinema Mode for TVs and second displays. One-time Universal Purchase ($2.99), works offline.
 
 ## Hackathons
 
